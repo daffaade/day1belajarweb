@@ -1,0 +1,145 @@
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+body {
+    background-color: white;
+    text-align: left;
+    font-family: Arial, sans-serif;
+}
+
+/* Header dan navbar */
+header {
+    position: sticky;
+  top: 0;
+  z-index: 100;
+  background-color: #1e1e1e; /* warna gelap elegan */
+  color: white;
+  padding: 15px 40px;
+}
+
+/* Flex biar h1 dan link sejajar */
+.navbar {
+  display: flex;
+  justify-content: space-between; /* judul di kiri, link di kanan */
+  align-items: center;
+}
+
+/* Judul */
+.navbar h1 {
+  margin: 0;
+  font-size: 24px;
+  text-transform: capitalize;
+}
+
+/* Link navigasi */
+.navbar a {
+  color: white;
+  text-decoration: none;
+  margin-left: 20px;
+  font-size: 16px;
+  transition: 0.3s;
+}
+
+/* Efek hover */
+.navbar a:hover {
+  color: #5edfff; /* biru muda pas dihover */
+  text-shadow: 0 0 10px #00bfff;
+}
+
+  .navbar a {
+    margin: 10px 0;
+  }
+
+/* Konten utama */
+main {
+    width: 80%;
+    margin: 10% auto;
+}
+
+main div {
+    background-color: white;
+    border-radius: 12px;
+    padding: 25px;
+    margin-bottom: 30px;
+}
+
+h2 {
+    color: #222;
+    margin-bottom: 12px;
+    font-size: 22px;
+    border-bottom: 2px solid #00bfff;
+    display: inline-block;
+    padding-bottom: 5px;
+}
+
+h4{
+    margin-top: 10px;
+    margin-left: 24px;
+}
+
+ul {
+  margin-top: 10px;
+  margin-left: 25px;
+}
+
+li {
+  margin-bottom: 10px;
+}
+
+span {
+  color: rgb(220, 20, 20);
+  font-weight: bold;
+}
+
+
+
+img {
+    margin-top: 15px;
+    max-width: 300px; /* batas maksimal lebar gambar */
+    height: 200px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(26, 15, 15, 0.1); 
+    
+}
+img:hover {
+    transform: scale(1.05);
+    transition: transform 0.5s;
+
+}
+/* ===== RESPONSIVE ===== */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .navbar a {
+    margin: 10px 0;
+  }
+
+  main {
+    width: 95%;
+  }
+
+  img {
+    width: 100%;
+  }
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    background-color: #1e1e1e;
+    color: white;
+    position: fixed;
+    width: 100%;
+    bottom: 0;
+}
